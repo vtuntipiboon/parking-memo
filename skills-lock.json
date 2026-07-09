@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "expose-localhost": {
+      "source": "ngrok/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/expose-localhost/SKILL.md",
+      "computedHash": "4413741f923ed027e4c743e46da5113bdf471fee64c4168dda73673813ae74d1"
+    }
+  }
+}
